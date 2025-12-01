@@ -1,0 +1,5 @@
+{
+  "name": "AudioInsight",
+  "description": "Intelligent audio analysis tool that transcribes, structures, and summarizes audio content with interactive timestamp syncing.",
+  "requestFramePermissions": []
+}
